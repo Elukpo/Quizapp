@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Quiz4You",
+  "description": "An elegant AI-powered quiz application that generates personalized assessments from your documents (PDFs, images, etc.) to help you study, teach, or learn effectively.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

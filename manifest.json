@@ -1,0 +1,18 @@
+
+{
+  "name": "Quiz4You",
+  "short_name": "Quiz4You",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "description": "AI-powered quiz generation from any document.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5692/5692030.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
